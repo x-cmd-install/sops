@@ -1,15 +1,81 @@
-- repo: terra_39
-  srcname: sops
+- repo: wakemeops
+  subrepo: secops
   binname: sops
   visiblename: sops
-  version: 3.8.1
-  origversion: 3.8.1-1.fc39
+  version: 3.11.0
+  origversion: 3.11.0-1~ops2deb
   status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: secops
+  binname: sops
+  visiblename: sops
+  version: 3.10.2
+  origversion: 3.10.2-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: secops
+  binname: sops
+  visiblename: sops
+  version: 3.10.1
+  origversion: 3.10.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: secops
+  binname: sops
+  visiblename: sops
+  version: 3.9.4
+  origversion: 3.9.4-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: secops
+  binname: sops
+  visiblename: sops
+  version: 3.9.3
+  origversion: 3.9.3-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: nix_stable_25_05
+  srcname: sops
+  visiblename: sops
+  version: 3.11.0
+  origversion: null
+  status: outdated
   summary: Simple and flexible tool for managing secrets
+  maintainers:
+    - contact@scrumplex.net
+    - joerg@thalheim.io
   licenses:
     - MPL-2.0
-  categories:
-    - Unspecified
+- repo: nix_stable_25_11
+  srcname: sops
+  visiblename: sops
+  version: 3.12.1
+  origversion: null
+  status: outdated
+  summary: Simple and flexible tool for managing secrets
+  maintainers:
+    - contact@scrumplex.net
+    - joerg@thalheim.io
+  licenses:
+    - MPL-2.0
+- repo: wakemeops
+  subrepo: secops
+  binname: sops
+  visiblename: sops
+  version: 3.9.2
+  origversion: 3.9.2-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
 - repo: alpine_3_20
   subrepo: community
   srcname: sops
@@ -49,13 +115,18 @@
     - michal@polanski.me
   licenses:
     - MPL-2.0
-- repo: homebrew
+- repo: nix_stable_24_11
   srcname: sops
   visiblename: sops
-  version: 3.13.3
+  version: 3.9.4
   origversion: null
-  status: newest
-  summary: Editor of encrypted files
+  status: outdated
+  summary: Simple and flexible tool for managing secrets
+  maintainers:
+    - contact@scrumplex.net
+    - joerg@thalheim.io
+  licenses:
+    - MPL-2.0
 - repo: alpine_3_23
   subrepo: community
   srcname: sops
@@ -183,6 +254,18 @@
     - MIT
   categories:
     - app-crypt
+- repo: terra_40
+  srcname: sops
+  binname: sops
+  visiblename: sops
+  version: 3.9.4
+  origversion: 3.9.4-1.fc40
+  status: outdated
+  summary: Simple and flexible tool for managing secrets
+  licenses:
+    - MPL-2.0
+  categories:
+    - Unspecified
 - repo: gentoo
   srcname: app-crypt/sops
   visiblename: app-crypt/sops
@@ -209,6 +292,13 @@
   origversion: null
   status: newest
   summary: Tool for managing secrets
+- repo: homebrew
+  srcname: sops
+  visiblename: sops
+  version: 3.13.3
+  origversion: null
+  status: newest
+  summary: Editor of encrypted files
 - repo: homebrew
   srcname: sops
   visiblename: sops
@@ -339,42 +429,6 @@
     - joerg@thalheim.io
   licenses:
     - MPL-2.0
-- repo: nix_stable_24_11
-  srcname: sops
-  visiblename: sops
-  version: 3.9.4
-  origversion: null
-  status: outdated
-  summary: Simple and flexible tool for managing secrets
-  maintainers:
-    - contact@scrumplex.net
-    - joerg@thalheim.io
-  licenses:
-    - MPL-2.0
-- repo: nix_stable_25_05
-  srcname: sops
-  visiblename: sops
-  version: 3.11.0
-  origversion: null
-  status: outdated
-  summary: Simple and flexible tool for managing secrets
-  maintainers:
-    - contact@scrumplex.net
-    - joerg@thalheim.io
-  licenses:
-    - MPL-2.0
-- repo: nix_stable_25_11
-  srcname: sops
-  visiblename: sops
-  version: 3.12.1
-  origversion: null
-  status: outdated
-  summary: Simple and flexible tool for managing secrets
-  maintainers:
-    - contact@scrumplex.net
-    - joerg@thalheim.io
-  licenses:
-    - MPL-2.0
 - repo: nix_stable_26_05
   srcname: sops
   visiblename: sops
@@ -478,17 +532,6 @@
     - MPL-2.0
   categories:
     - Productivity/Security
-- repo: parabola
-  subrepo: extra
-  srcname: sops
-  binname: sops
-  visiblename: sops
-  version: 3.13.3
-  origversion: 3.13.3-1
-  status: newest
-  summary: Editor of encrypted files that supports YAML, JSON, ENV, INI and BINARY formats
-  licenses:
-    - MPL-2.0
 - repo: pkgsrc_2026_2
   srcname: security/sops
   binname: sops
@@ -554,42 +597,6 @@
   summary: Simple and flexible tool for managing secrets
   maintainers:
     - termux@github
-- repo: terra_39
-  srcname: sops
-  binname: sops
-  visiblename: sops
-  version: 3.9.2
-  origversion: 3.9.2-1.fc39
-  status: outdated
-  summary: Simple and flexible tool for managing secrets
-  licenses:
-    - MPL-2.0
-  categories:
-    - Unspecified
-- repo: terra_39
-  srcname: sops
-  binname: sops
-  visiblename: sops
-  version: 3.9.2
-  origversion: 3.9.2-1.fc39
-  status: outdated
-  summary: Simple and flexible tool for managing secrets
-  licenses:
-    - MPL-2.0
-  categories:
-    - Unspecified
-- repo: terra_40
-  srcname: sops
-  binname: sops
-  visiblename: sops
-  version: 3.9.4
-  origversion: 3.9.4-1.fc40
-  status: outdated
-  summary: Simple and flexible tool for managing secrets
-  licenses:
-    - MPL-2.0
-  categories:
-    - Unspecified
 - repo: terra_40
   srcname: sops
   binname: sops
@@ -714,60 +721,6 @@
   visiblename: sops
   version: 3.12.1
   origversion: 3.12.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: secops
-  binname: sops
-  visiblename: sops
-  version: 3.11.0
-  origversion: 3.11.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: secops
-  binname: sops
-  visiblename: sops
-  version: 3.10.2
-  origversion: 3.10.2-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: secops
-  binname: sops
-  visiblename: sops
-  version: 3.10.1
-  origversion: 3.10.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: secops
-  binname: sops
-  visiblename: sops
-  version: 3.9.4
-  origversion: 3.9.4-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: secops
-  binname: sops
-  visiblename: sops
-  version: 3.9.3
-  origversion: 3.9.3-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: secops
-  binname: sops
-  visiblename: sops
-  version: 3.9.2
-  origversion: 3.9.2-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
