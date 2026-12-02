@@ -38,7 +38,7 @@ x install sops
 
 ## 流行度
 
-- **Star**: 23,941 · **Fork**: 1,133 · **开放 issue**: 967 · **贡献者**: 193
+- **Star**: 23,958 · **Fork**: 1,134 · **开放 issue**: 967 · **贡献者**: 193
 
 ## 累计统计
 
@@ -48,12 +48,12 @@ x install sops
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 4 | 15 | 1 | 4 | 3 |
-| last60d | 2026-10-02 | 0 | 10 | 28 | 1 | 7 | 9 |
-| 90d | 2026-09-02 | 0 | 13 | 33 | 2 | 9 | 13 |
-| last180d | 2026-06-04 | 2 | 55 | 42 | 10 | 23 | 59 |
-| 360d | 2025-12-06 | 6 | 157 | 59 | 41 | 39 | 215 |
-| last720d | 2024-12-11 | 12 | 343 | 70 | 96 | 62 | 879 |
+| 30d | 2026-11-02 | 0 | 4 | 14 | 1 | 4 | 3 |
+| last60d | 2026-10-03 | 0 | 10 | 28 | 1 | 7 | 9 |
+| 90d | 2026-09-03 | 0 | 13 | 33 | 2 | 9 | 13 |
+| last180d | 2026-06-05 | 2 | 55 | 41 | 10 | 23 | 59 |
+| 360d | 2025-12-07 | 6 | 157 | 58 | 41 | 39 | 215 |
+| last720d | 2024-12-12 | 12 | 343 | 70 | 96 | 62 | 879 |
 
 ## Release 资产
 
@@ -81,6 +81,19 @@ x install sops
 | [sops_3.13.3_amd64.deb](https://github.com/getsops/sops/releases/download/v3.13.3/sops_3.13.3_amd64.deb) | 15.7 MiB | `runtime/deb/amd64` |
 | [sops_3.13.3_arm64.deb](https://github.com/getsops/sops/releases/download/v3.13.3/sops_3.13.3_arm64.deb) | 14.2 MiB | `runtime/deb/arm64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/sops) 上共有 **68** 个发行版报告此项目。**24** 个 ✅ 已是最新上游版本，**22** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Arch | `3.13.3` | ✅ latest |
+| Homebrew | `3.13.3` | ✅ latest |
+| Nix unstable | `3.13.3` | ✅ latest |
+| Void | `3.13.3` | ✅ latest |
+| Alpine edge | `3.12.2` | ⚠️ outdated |
+| openSUSE Tumbleweed | `3.13.3` | ✅ latest |
+
 ## 改进这些数据
 
 sops 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `sops` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -90,4 +103,4 @@ sops 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261201.yml` · 2026-12-01T18:16:43Z._
+_数据快照: `data/card/261202.yml` · 2026-12-02T22:20:30Z._
