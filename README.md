@@ -33,27 +33,27 @@ Total: **23,998** lines of code across **103** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v3.13.3` (2026-07-23)
-- **Last commit**: 2026-11-30
+- **Last commit**: 2026-12-07
 - **Assets in release**: 21
 
 ## Popularity
 
-- **Stars**: 23,978 · **Forks**: 1,139 · **Open issues**: 968 · **Contributors**: 193
+- **Stars**: 23,997 · **Forks**: 1,143 · **Open issues**: 968 · **Contributors**: 193
 
 ## Totals (cumulative)
 
-- **Releases**: 38 · **Merged PRs**: 924 · **Open PRs**: 105 · **Closed issues**: 583 · **Open issues**: 385 · **Commits**: 2730
+- **Releases**: 38 · **Merged PRs**: 925 · **Open PRs**: 109 · **Closed issues**: 583 · **Open issues**: 385 · **Commits**: 2732
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 3 | 18 | 1 | 5 | 0 |
-| last60d | 2026-10-07 | 0 | 9 | 33 | 1 | 8 | 0 |
-| 90d | 2026-09-07 | 0 | 12 | 36 | 1 | 10 | 0 |
-| last180d | 2026-06-09 | 2 | 53 | 45 | 10 | 24 | 0 |
-| 360d | 2025-12-11 | 6 | 154 | 63 | 41 | 39 | 0 |
-| last720d | 2024-12-16 | 12 | 338 | 75 | 94 | 63 | 876 |
+| 30d | 2026-11-08 | 0 | 4 | 21 | 1 | 5 | 3 |
+| last60d | 2026-10-09 | 0 | 10 | 35 | 1 | 7 | 8 |
+| 90d | 2026-09-09 | 0 | 13 | 39 | 1 | 9 | 13 |
+| last180d | 2026-06-11 | 2 | 54 | 49 | 9 | 23 | 58 |
+| 360d | 2025-12-13 | 6 | 155 | 66 | 41 | 38 | 197 |
+| last720d | 2024-12-18 | 12 | 338 | 79 | 93 | 63 | 872 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for sops lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:42:51Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T12:46:36Z._
