@@ -38,7 +38,7 @@ Total: **23,998** lines of code across **103** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 24,003 · **Forks**: 1,143 · **Open issues**: 968 · **Contributors**: 193
+- **Stars**: 24,010 · **Forks**: 1,143 · **Open issues**: 968 · **Contributors**: 193
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **23,998** lines of code across **103** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 3 | 21 | 1 | 5 | 0 |
-| last60d | 2026-10-10 | 0 | 10 | 35 | 1 | 7 | 0 |
-| 90d | 2026-09-10 | 0 | 13 | 39 | 1 | 9 | 0 |
-| last180d | 2026-06-12 | 2 | 54 | 49 | 9 | 23 | 0 |
-| 360d | 2025-12-14 | 6 | 155 | 66 | 41 | 38 | 0 |
-| last720d | 2024-12-19 | 12 | 338 | 79 | 93 | 62 | 871 |
+| 30d | 2026-11-10 | 0 | 3 | 21 | 1 | 4 | 3 |
+| last60d | 2026-10-11 | 0 | 10 | 34 | 1 | 6 | 8 |
+| 90d | 2026-09-11 | 0 | 13 | 39 | 1 | 9 | 13 |
+| last180d | 2026-06-13 | 2 | 54 | 49 | 9 | 23 | 58 |
+| 360d | 2025-12-15 | 6 | 152 | 66 | 40 | 38 | 197 |
+| last720d | 2024-12-20 | 12 | 337 | 79 | 93 | 62 | 871 |
 
 ## Release assets
 
@@ -81,6 +81,20 @@ Total: **23,998** lines of code across **103** files in the top 5 languages.
 | [sops_3.13.3_amd64.deb](https://github.com/getsops/sops/releases/download/v3.13.3/sops_3.13.3_amd64.deb) | 15.7 MiB | `runtime/deb/amd64` |
 | [sops_3.13.3_arm64.deb](https://github.com/getsops/sops/releases/download/v3.13.3/sops_3.13.3_arm64.deb) | 14.2 MiB | `runtime/deb/arm64` |
 
+## Distribution status
+
+Reported by **73** distros on [repology.org](https://repology.org/project/sops). **28** are ✅ on the latest upstream release, **23** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `3.13.3` | ✅ latest |
+| Arch | `3.13.3` | ✅ latest |
+| Homebrew | `3.13.3` | ✅ latest |
+| Nix unstable | `3.13.3` | ✅ latest |
+| Void | `3.13.3` | ✅ latest |
+| Alpine edge | `3.12.2` | ⚠️ outdated |
+| openSUSE Tumbleweed | `3.13.3` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for sops lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `sops` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -90,4 +104,4 @@ Install metadata for sops lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T12:42:42Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T16:14:09Z._
