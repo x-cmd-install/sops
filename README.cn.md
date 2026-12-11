@@ -38,22 +38,22 @@ x install sops
 
 ## 流行度
 
-- **Star**: 24,010 · **Fork**: 1,143 · **开放 issue**: 968 · **贡献者**: 193
+- **Star**: 24,020 · **Fork**: 1,143 · **开放 issue**: 969 · **贡献者**: 193
 
 ## 累计统计
 
-- **发布数**: 38 · **已合并 PR**: 925 · **开放 PR**: 109 · **已关闭 issue**: 583 · **开放 issue**: 385 · **提交数**: 2732
+- **发布数**: 38 · **已合并 PR**: 925 · **开放 PR**: 108 · **已关闭 issue**: 583 · **开放 issue**: 386 · **提交数**: 2732
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 3 | 21 | 1 | 4 | 3 |
-| last60d | 2026-10-11 | 0 | 10 | 34 | 1 | 6 | 8 |
-| 90d | 2026-09-11 | 0 | 13 | 39 | 1 | 9 | 13 |
-| last180d | 2026-06-13 | 2 | 54 | 49 | 9 | 23 | 58 |
-| 360d | 2025-12-15 | 6 | 152 | 66 | 40 | 38 | 197 |
-| last720d | 2024-12-20 | 12 | 337 | 79 | 93 | 62 | 871 |
+| 30d | 2026-11-11 | 0 | 3 | 21 | 1 | 5 | 3 |
+| last60d | 2026-10-12 | 0 | 10 | 33 | 1 | 6 | 8 |
+| 90d | 2026-09-12 | 0 | 13 | 39 | 1 | 10 | 13 |
+| last180d | 2026-06-14 | 2 | 54 | 49 | 9 | 24 | 58 |
+| 360d | 2025-12-16 | 6 | 151 | 66 | 40 | 39 | 197 |
+| last720d | 2024-12-21 | 12 | 336 | 79 | 93 | 63 | 869 |
 
 ## Release 资产
 
@@ -81,20 +81,6 @@ x install sops
 | [sops_3.13.3_amd64.deb](https://github.com/getsops/sops/releases/download/v3.13.3/sops_3.13.3_amd64.deb) | 15.7 MiB | `runtime/deb/amd64` |
 | [sops_3.13.3_arm64.deb](https://github.com/getsops/sops/releases/download/v3.13.3/sops_3.13.3_arm64.deb) | 14.2 MiB | `runtime/deb/arm64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/sops) 上共有 **73** 个发行版报告此项目。**28** 个 ✅ 已是最新上游版本，**23** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `3.13.3` | ✅ latest |
-| Arch | `3.13.3` | ✅ latest |
-| Homebrew | `3.13.3` | ✅ latest |
-| Nix unstable | `3.13.3` | ✅ latest |
-| Void | `3.13.3` | ✅ latest |
-| Alpine edge | `3.12.2` | ⚠️ outdated |
-| openSUSE Tumbleweed | `3.13.3` | ✅ latest |
-
 ## 改进这些数据
 
 sops 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `sops` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -104,4 +90,4 @@ sops 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261210.yml` · 2026-12-10T16:14:10Z._
+_数据快照: `data/card/261211.yml` · 2026-12-11T16:32:13Z._
