@@ -14,11 +14,11 @@ x install sops
 
 ## Code insight
 
-Total: **24,459** lines of code across **108** files in the top 5 languages.
+Total: **24,695** lines of code across **109** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 21,902 | 2,105 | 2,447 | 88 |
+| Go | 22,138 | 2,110 | 2,486 | 89 |
 | Rust | 1,692 | 23 | 69 | 1 |
 | Yaml | 238 | 11 | 9 | 10 |
 | ReStructuredText | 162 | 0 | 73 | 4 |
@@ -38,22 +38,22 @@ Total: **24,459** lines of code across **108** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 24,025 · **Forks**: 1,143 · **Open issues**: 969 · **Contributors**: 203
+- **Stars**: 24,034 · **Forks**: 1,141 · **Open issues**: 970 · **Contributors**: 208
 
 ## Totals (cumulative)
 
-- **Releases**: 38 · **Merged PRs**: 939 · **Open PRs**: 96 · **Closed issues**: 588 · **Open issues**: 381 · **Commits**: 2774
+- **Releases**: 38 · **Merged PRs**: 946 · **Open PRs**: 90 · **Closed issues**: 592 · **Open issues**: 378 · **Commits**: 2799
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 10 | 15 | 1 | 5 | 0 |
-| last60d | 2026-10-13 | 0 | 19 | 24 | 1 | 6 | 0 |
-| 90d | 2026-09-13 | 0 | 27 | 28 | 2 | 9 | 0 |
-| last180d | 2026-06-15 | 2 | 66 | 38 | 10 | 23 | 0 |
-| 360d | 2025-12-17 | 6 | 165 | 55 | 41 | 38 | 0 |
-| last720d | 2024-12-22 | 12 | 350 | 67 | 95 | 61 | 908 |
+| 30d | 2026-11-13 | 0 | 13 | 13 | 2 | 5 | 13 |
+| last60d | 2026-10-14 | 0 | 24 | 20 | 2 | 6 | 25 |
+| 90d | 2026-09-14 | 0 | 32 | 24 | 3 | 9 | 36 |
+| last180d | 2026-06-16 | 2 | 71 | 33 | 12 | 22 | 74 |
+| 360d | 2025-12-18 | 6 | 172 | 49 | 43 | 36 | 221 |
+| last720d | 2024-12-23 | 12 | 355 | 61 | 98 | 59 | 933 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for sops lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T16:22:03Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:43:02Z._
