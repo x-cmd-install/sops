@@ -14,11 +14,11 @@ x install sops
 
 ## Code insight
 
-Total: **24,695** lines of code across **109** files in the top 5 languages.
+Total: **24,746** lines of code across **109** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 22,138 | 2,110 | 2,486 | 89 |
+| Go | 22,183 | 2,113 | 2,497 | 89 |
 | Rust | 1,692 | 23 | 69 | 1 |
 | Yaml | 238 | 11 | 9 | 10 |
 | ReStructuredText | 162 | 0 | 73 | 4 |
@@ -33,27 +33,27 @@ Total: **24,695** lines of code across **109** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v3.13.3` (2026-07-23)
-- **Last commit**: 2026-12-12
+- **Last commit**: 2026-12-14
 - **Assets in release**: 21
 
 ## Popularity
 
-- **Stars**: 24,034 · **Forks**: 1,141 · **Open issues**: 970 · **Contributors**: 208
+- **Stars**: 24,060 · **Forks**: 1,141 · **Open issues**: 971 · **Contributors**: 209
 
 ## Totals (cumulative)
 
-- **Releases**: 38 · **Merged PRs**: 946 · **Open PRs**: 90 · **Closed issues**: 592 · **Open issues**: 378 · **Commits**: 2799
+- **Releases**: 38 · **Merged PRs**: 950 · **Open PRs**: 93 · **Closed issues**: 593 · **Open issues**: 378 · **Commits**: 2813
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 13 | 13 | 2 | 5 | 13 |
-| last60d | 2026-10-14 | 0 | 24 | 20 | 2 | 6 | 25 |
-| 90d | 2026-09-14 | 0 | 32 | 24 | 3 | 9 | 36 |
-| last180d | 2026-06-16 | 2 | 71 | 33 | 12 | 22 | 74 |
-| 360d | 2025-12-18 | 6 | 172 | 49 | 43 | 36 | 221 |
-| last720d | 2024-12-23 | 12 | 355 | 61 | 98 | 59 | 933 |
+| 30d | 2026-11-15 | 0 | 15 | 18 | 1 | 6 | 15 |
+| last60d | 2026-10-16 | 0 | 26 | 22 | 2 | 7 | 27 |
+| 90d | 2026-09-16 | 0 | 34 | 29 | 3 | 10 | 38 |
+| last180d | 2026-06-18 | 2 | 73 | 36 | 11 | 23 | 79 |
+| 360d | 2025-12-20 | 6 | 176 | 52 | 44 | 36 | 226 |
+| last720d | 2024-12-25 | 12 | 354 | 63 | 99 | 59 | 941 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for sops lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:43:02Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:20:48Z._
