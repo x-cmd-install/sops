@@ -38,7 +38,7 @@ Total: **24,746** lines of code across **109** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 24,081 · **Forks**: 1,142 · **Open issues**: 972 · **Contributors**: 208
+- **Stars**: 24,085 · **Forks**: 1,144 · **Open issues**: 972 · **Contributors**: 208
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **24,746** lines of code across **109** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 12 | 20 | 0 | 7 | 15 |
-| last60d | 2026-10-19 | 0 | 23 | 23 | 2 | 8 | 27 |
-| 90d | 2026-09-19 | 0 | 33 | 30 | 3 | 11 | 38 |
-| last180d | 2026-06-21 | 2 | 72 | 38 | 9 | 24 | 79 |
-| 360d | 2025-12-23 | 6 | 174 | 54 | 43 | 37 | 226 |
-| last720d | 2024-12-28 | 12 | 354 | 65 | 99 | 60 | 933 |
+| 30d | 2026-11-19 | 0 | 11 | 20 | 0 | 7 | 15 |
+| last60d | 2026-10-20 | 0 | 23 | 23 | 2 | 8 | 27 |
+| 90d | 2026-09-20 | 0 | 33 | 30 | 3 | 11 | 38 |
+| last180d | 2026-06-22 | 2 | 70 | 38 | 9 | 24 | 79 |
+| 360d | 2025-12-24 | 6 | 174 | 54 | 43 | 37 | 226 |
+| last720d | 2024-12-29 | 12 | 354 | 65 | 99 | 60 | 933 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for sops lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:48:27Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:34:57Z._
