@@ -33,27 +33,27 @@ Total: **25,242** lines of code across **112** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v3.13.3` (2026-07-23)
-- **Last commit**: 2026-12-20
+- **Last commit**: 2026-12-21
 - **Assets in release**: 21
 
 ## Popularity
 
-- **Stars**: 24,100 · **Forks**: 1,144 · **Open issues**: 973 · **Contributors**: 210
+- **Stars**: 24,113 · **Forks**: 1,145 · **Open issues**: 973 · **Contributors**: 210
 
 ## Totals (cumulative)
 
-- **Releases**: 38 · **Merged PRs**: 958 · **Open PRs**: 88 · **Closed issues**: 595 · **Open issues**: 378 · **Commits**: 2839
+- **Releases**: 38 · **Merged PRs**: 959 · **Open PRs**: 89 · **Closed issues**: 595 · **Open issues**: 378 · **Commits**: 2841
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 17 | 15 | 1 | 7 | 26 |
-| last60d | 2026-10-22 | 0 | 29 | 18 | 3 | 8 | 36 |
-| 90d | 2026-09-22 | 0 | 38 | 25 | 4 | 10 | 49 |
-| last180d | 2026-06-24 | 2 | 77 | 31 | 11 | 23 | 88 |
-| 360d | 2025-12-26 | 6 | 182 | 47 | 45 | 36 | 236 |
-| last720d | 2024-12-31 | 12 | 361 | 58 | 101 | 59 | 955 |
+| 30d | 2026-11-22 | 0 | 18 | 16 | 1 | 7 | 27 |
+| last60d | 2026-10-23 | 0 | 29 | 19 | 3 | 8 | 37 |
+| 90d | 2026-09-23 | 0 | 39 | 26 | 4 | 10 | 50 |
+| last180d | 2026-06-25 | 2 | 78 | 32 | 11 | 23 | 89 |
+| 360d | 2025-12-27 | 6 | 183 | 48 | 45 | 36 | 237 |
+| last720d | 2025-01-01 | 11 | 362 | 59 | 101 | 58 | 956 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for sops lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:01:48Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:10:32Z._
