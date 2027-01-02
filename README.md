@@ -14,12 +14,12 @@ x install sops
 
 ## Code insight
 
-Total: **30,094** lines of code across **136** files in the top 5 languages.
+Total: **30,335** lines of code across **136** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 26,966 | 2,344 | 2,973 | 116 |
-| Rust | 2,255 | 39 | 105 | 1 |
+| Go | 27,160 | 2,362 | 2,978 | 116 |
+| Rust | 2,302 | 39 | 107 | 1 |
 | Yaml | 238 | 11 | 9 | 10 |
 | ReStructuredText | 162 | 0 | 73 | 4 |
 | Json | 152 | 0 | 0 | 5 |
@@ -33,27 +33,27 @@ Total: **30,094** lines of code across **136** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v3.13.3` (2026-07-23)
-- **Last commit**: 2026-12-31
+- **Last commit**: 2027-01-01
 - **Assets in release**: 21
 
 ## Popularity
 
-- **Stars**: 24,208 · **Forks**: 1,168 · **Open issues**: 977 · **Contributors**: 229
+- **Stars**: 24,219 · **Forks**: 1,169 · **Open issues**: 979 · **Contributors**: 229
 
 ## Totals (cumulative)
 
-- **Releases**: 38 · **Merged PRs**: 1040 · **Open PRs**: 96 · **Closed issues**: 609 · **Open issues**: 368 · **Commits**: 3139
+- **Releases**: 38 · **Merged PRs**: 1047 · **Open PRs**: 97 · **Closed issues**: 609 · **Open issues**: 370 · **Commits**: 3155
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 94 | 26 | 4 | 6 | 157 |
-| last60d | 2026-11-02 | 0 | 105 | 29 | 6 | 9 | 172 |
-| 90d | 2026-10-03 | 0 | 117 | 36 | 7 | 11 | 186 |
-| last180d | 2026-07-05 | 1 | 153 | 39 | 15 | 21 | 223 |
-| 360d | 2026-01-06 | 6 | 261 | 54 | 50 | 35 | 377 |
-| last720d | 2025-01-11 | 11 | 441 | 67 | 106 | 57 | 1250 |
+| 30d | 2026-12-03 | 0 | 99 | 26 | 4 | 8 | 165 |
+| last60d | 2026-11-03 | 0 | 111 | 30 | 6 | 11 | 180 |
+| 90d | 2026-10-04 | 0 | 124 | 37 | 7 | 13 | 194 |
+| last180d | 2026-07-06 | 1 | 157 | 40 | 14 | 21 | 231 |
+| 360d | 2026-01-07 | 6 | 268 | 55 | 50 | 37 | 385 |
+| last720d | 2025-01-12 | 11 | 448 | 68 | 106 | 58 | 1266 |
 
 ## Release assets
 
@@ -81,21 +81,6 @@ Total: **30,094** lines of code across **136** files in the top 5 languages.
 | [sops_3.13.3_amd64.deb](https://github.com/getsops/sops/releases/download/v3.13.3/sops_3.13.3_amd64.deb) | 15.7 MiB | `runtime/deb/amd64` |
 | [sops_3.13.3_arm64.deb](https://github.com/getsops/sops/releases/download/v3.13.3/sops_3.13.3_arm64.deb) | 14.2 MiB | `runtime/deb/arm64` |
 
-## Distribution status
-
-Reported by **77** distros on [repology.org](https://repology.org/project/sops). **32** are ✅ on the latest upstream release, **22** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `3.13.3` | ✅ latest |
-| Debian 14 | `3.13.3` | ✅ latest |
-| Arch | `3.13.3` | ✅ latest |
-| Homebrew | `3.13.3` | ✅ latest |
-| Nix unstable | `3.13.3` | ✅ latest |
-| Void | `3.13.3` | ✅ latest |
-| Alpine edge | `3.12.2` | ⚠️ outdated |
-| openSUSE Tumbleweed | `3.13.3` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for sops lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `sops` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -105,4 +90,4 @@ Install metadata for sops lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:24:45Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T06:58:04Z._
